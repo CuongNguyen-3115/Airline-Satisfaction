@@ -1,0 +1,5 @@
+{
+  "name": "Airline Satisfaction DSS",
+  "description": "Hệ thống hỗ trợ ra quyết định dự đoán mức độ hài lòng của hành khách hàng không, tích hợp Gemini AI để đề xuất hành động.",
+  "requestFramePermissions": []
+}

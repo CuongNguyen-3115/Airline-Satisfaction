@@ -1,0 +1,21 @@
+Unnamed: 0,id,Gender,Customer Type,Age,Type of Travel,Class,Flight Distance,Inflight wifi service,Departure/Arrival time convenient,Ease of Online booking,Gate location,Food and drink,Online boarding,Seat comfort,Inflight entertainment,On-board service,Leg room service,Baggage handling,Checkin service,Inflight service,Cleanliness,Departure Delay in Minutes,Arrival Delay in Minutes
+25057,65404,Male,Loyal Customer,48,Personal Travel,Eco,432,2,5,2,2,1,2,1,1,5,3,4,5,4,1,12,5.0
+10905,121204,Female,Loyal Customer,17,Business travel,Eco Plus,2402,5,3,3,3,5,5,5,4,3,2,1,5,2,5,0,0.0
+16346,5633,Female,Loyal Customer,29,Business travel,Eco Plus,685,1,4,4,4,1,1,1,1,4,2,3,2,4,1,27,18.0
+1717,89670,Male,disloyal Customer,26,Business travel,Eco,950,3,3,3,3,2,3,2,2,3,2,4,4,4,2,0,0.0
+11314,60566,Female,Loyal Customer,20,Personal Travel,Eco Plus,862,2,1,2,2,1,2,1,1,2,1,1,1,1,1,2,0.0
+2977,109772,Male,disloyal Customer,49,Business travel,Business,1092,2,2,2,3,3,2,3,3,3,1,3,4,3,3,0,0.0
+19498,101327,Male,Loyal Customer,55,Personal Travel,Eco,986,4,5,4,3,3,4,3,3,4,5,4,3,4,3,0,0.0
+15149,106481,Female,Loyal Customer,43,Personal Travel,Eco,1624,3,3,3,3,3,1,3,3,3,3,3,4,3,3,45,55.0
+7437,40560,Female,disloyal Customer,32,Business travel,Eco,391,3,4,3,3,2,3,5,2,3,3,4,3,4,2,0,0.0
+15469,84397,Female,Loyal Customer,33,Business travel,Business,591,2,3,3,3,4,4,4,2,2,2,2,3,2,4,5,0.0
+6762,14154,Female,Loyal Customer,50,Business travel,Eco Plus,654,4,2,2,2,5,2,4,4,4,4,4,5,4,1,4,29.0
+17977,34467,Male,Loyal Customer,48,Business travel,Eco,266,5,1,1,1,5,5,5,5,2,3,5,4,4,5,0,21.0
+11526,119612,Male,Loyal Customer,56,Personal Travel,Eco,1979,2,1,2,3,5,2,5,5,4,2,4,2,4,5,0,0.0
+10080,3193,Male,Loyal Customer,42,Business travel,Business,3441,2,2,2,2,5,4,5,5,2,2,2,5,1,5,110,144.0
+13355,36994,Male,Loyal Customer,30,Business travel,Eco,667,5,5,5,5,5,5,5,5,4,3,3,5,5,5,0,0.0
+14486,58477,Male,Loyal Customer,43,Business travel,Business,719,3,3,4,3,3,4,5,5,5,5,5,3,5,3,3,11.0
+6797,128144,Female,Loyal Customer,55,Business travel,Business,1849,3,3,3,3,4,5,5,5,5,5,5,5,5,4,0,0.0
+20141,46542,Male,Loyal Customer,59,Business travel,Eco,125,5,1,5,1,5,5,5,5,4,3,2,5,3,5,0,0.0
+16398,118075,Female,disloyal Customer,45,Business travel,Business,1276,2,2,2,3,5,2,5,5,5,4,5,4,4,5,8,0.0
+14646,32053,Female,Loyal Customer,46,Business travel,Business,1832,0,5,0,2,1,2,4,1,1,1,1,3,1,3,0,0.0
